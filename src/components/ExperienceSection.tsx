@@ -24,7 +24,7 @@ export function ExperienceSection() {
             {EXPERIENCES.map((exp, idx) => (
               <div
                 key={idx}
-                className="rounded-xl border border-zinc-200 dark:border-zinc-800/80 bg-white dark:bg-zinc-900/40 p-5 sm:p-7 shadow-sm dark:shadow-none"
+                className="group rounded-xl border border-zinc-200 dark:border-zinc-800/80 bg-white dark:bg-zinc-900/40 p-5 sm:p-7 shadow-xs hover:shadow-lg dark:hover:shadow-emerald-500/5 hover:border-emerald-500/40 dark:hover:border-emerald-500/30 hover:-translate-y-0.5 transition-all duration-300"
               >
                 <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-1 sm:gap-2">
                   <div>
@@ -88,7 +88,7 @@ export function ExperienceSection() {
             {EDUCATION_DATA.map((edu, idx) => (
               <div
                 key={idx}
-                className="rounded-xl border border-zinc-200 dark:border-zinc-800/80 bg-white dark:bg-zinc-900/40 p-5 sm:p-6 shadow-sm dark:shadow-none flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+                className="group rounded-xl border border-zinc-200 dark:border-zinc-800/80 bg-white dark:bg-zinc-900/40 p-5 sm:p-6 shadow-xs hover:shadow-md hover:border-emerald-500/40 dark:hover:border-emerald-500/30 hover:-translate-y-0.5 transition-all duration-300 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
               >
                 <div>
                   <h4 className="text-base font-bold text-zinc-900 dark:text-white">

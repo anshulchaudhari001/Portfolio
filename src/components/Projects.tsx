@@ -17,7 +17,7 @@ export function Projects() {
           {PROJECTS.map((project, idx) => (
             <div
               key={idx}
-              className="rounded-xl border border-zinc-200 dark:border-zinc-800/80 bg-white dark:bg-zinc-900/40 p-6 sm:p-8 hover:border-zinc-300 dark:hover:border-zinc-700/80 transition-colors shadow-sm dark:shadow-none"
+              className="group rounded-xl border border-zinc-200 dark:border-zinc-800/80 bg-white dark:bg-zinc-900/40 p-6 sm:p-8 hover:border-emerald-500/40 dark:hover:border-emerald-500/30 hover:shadow-xl dark:hover:shadow-emerald-500/5 hover:-translate-y-1 transition-all duration-300"
             >
               {/* Header */}
               <div className="flex flex-wrap items-start justify-between gap-4">
